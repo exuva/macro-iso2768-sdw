@@ -152,7 +152,7 @@ MIT License - voir fichier LICENSE pour details
 
 ## Auteur
 
-**exuva** - Macro developpee pour Safran SED STT
+**exuva** - Engineer
 
 ## Liens utiles
 
